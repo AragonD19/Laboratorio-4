@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3bf7bd6d4804e7b449359d619013943a, type: 3}
   m_Name: GoldCoin
   m_EditorClassIdentifier: 
+  id: 2
   pickupName: Moneda de Oro
   icon: {fileID: 0}
   effectType: 2

@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3bf7bd6d4804e7b449359d619013943a, type: 3}
   m_Name: Key
   m_EditorClassIdentifier: 
+  id: 3
   pickupName: Llave
   icon: {fileID: 21300000, guid: c2fb36c400f1e1f49b545ea621a51ac1, type: 3}
   effectType: 3

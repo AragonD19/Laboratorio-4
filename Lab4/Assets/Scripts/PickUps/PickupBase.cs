@@ -16,7 +16,14 @@ public class PickupBase : MonoBehaviour
 
     void Collect()
     {
-        pickupEventChannel.RaiseEvent(data);
+
+        pickupEventChannel?.RaiseEvent(data);
+
+
+        if (!string.IsNullOrEmpty(data?.id))
+            PersistenceManager.Instance?.RegisterCollected(data.id);
+
         Destroy(gameObject);
+
     }
 }
